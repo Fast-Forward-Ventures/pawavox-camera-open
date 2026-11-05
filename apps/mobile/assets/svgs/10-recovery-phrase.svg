@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <title>Recovery phrase setup</title>
+  <rect width="400" height="800" fill="#0A0A0A"/>
+  <rect x="40" y="40" width="320" height="720" fill="#000000" stroke="#2E2E2E" stroke-width="2" rx="40"/>
+  <rect x="50" y="50" width="300" height="700" fill="#0A0A0A" rx="32"/>
+  <rect x="155" y="65" width="90" height="22" fill="#000000" rx="11"/>
+  <text x="72" y="120" font-family="Geist, Inter, system-ui, sans-serif" font-size="14" fill="#A8A8A8">‹ Back</text>
+  <text x="72" y="170" font-family="Geist, Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#FAFAFA">Your recovery phrase</text>
+  <text x="72" y="206" font-family="Geist, Inter, system-ui, sans-serif" font-size="13" fill="#A8A8A8">Write these 12 words down on paper. Anyone</text>
+  <text x="72" y="223" font-family="Geist, Inter, system-ui, sans-serif" font-size="13" fill="#A8A8A8">with them can access your recordings.</text>
+  <g font-family="JetBrains Mono, Courier New, monospace" font-size="12">
+    <rect x="72" y="246" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="86" y="262" fill="#666">01</text>
+    <text x="100" y="271" fill="#FAFAFA">harbour</text>
+    <rect x="200" y="246" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="214" y="262" fill="#666">02</text>
+    <text x="228" y="271" fill="#FAFAFA">lantern</text>
+    <rect x="72" y="294" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="86" y="310" fill="#666">03</text>
+    <text x="100" y="319" fill="#FAFAFA">canvas</text>
+    <rect x="200" y="294" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="214" y="310" fill="#666">04</text>
+    <text x="228" y="319" fill="#FAFAFA">summit</text>
+    <rect x="72" y="342" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="86" y="358" fill="#666">05</text>
+    <text x="100" y="367" fill="#FAFAFA">bronze</text>
+    <rect x="200" y="342" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="214" y="358" fill="#666">06</text>
+    <text x="228" y="367" fill="#FAFAFA">orchid</text>
+    <rect x="72" y="390" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="86" y="406" fill="#666">07</text>
+    <text x="100" y="415" fill="#FAFAFA">meadow</text>
+    <rect x="200" y="390" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="214" y="406" fill="#666">08</text>
+    <text x="228" y="415" fill="#FAFAFA">tundra</text>
+    <rect x="72" y="438" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="86" y="454" fill="#666">09</text>
+    <text x="100" y="463" fill="#FAFAFA">vellum</text>
+    <rect x="200" y="438" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="214" y="454" fill="#666">10</text>
+    <text x="228" y="463" fill="#FAFAFA">pebble</text>
+    <rect x="72" y="486" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="86" y="502" fill="#666">11</text>
+    <text x="100" y="511" fill="#FAFAFA">syrup</text>
+    <rect x="200" y="486" width="120" height="40" fill="#1F1F1F" rx="2"/>
+    <text x="214" y="502" fill="#666">12</text>
+    <text x="228" y="511" fill="#FAFAFA">ember</text>
+  </g>
+  <rect x="72" y="554" width="256" height="64" fill="#1F1F1F" stroke="#FF6B6B" stroke-width="0.5" rx="2"/>
+  <circle cx="92" cy="574" r="6" fill="#FF6B6B"/>
+  <text x="92" y="578" font-family="Geist, Inter, system-ui, sans-serif" font-size="9" font-weight="700" fill="#0A0A0A" text-anchor="middle">!</text>
+  <text x="108" y="578" font-family="Geist, Inter, system-ui, sans-serif" font-size="12" font-weight="500" fill="#FAFAFA">Never screenshot or store digitally</text>
+  <text x="108" y="596" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" fill="#A8A8A8">Pen and paper only. Keep somewhere safe.</text>
+  <rect x="72" y="638" width="256" height="44" fill="#1F1F1F" stroke="#2E2E2E" stroke-width="0.5" rx="8"/>
+  <text x="200" y="664" font-family="Geist, Inter, system-ui, sans-serif" font-size="13" fill="#FAFAFA" text-anchor="middle">Copy to clipboard, briefly</text>
+  <rect x="72" y="694" width="256" height="44" fill="#FAFAFA" rx="8"/>
+  <text x="200" y="720" font-family="Geist, Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#0A0A0A" text-anchor="middle">I've written it down</text>
+</svg>

@@ -1,0 +1,1 @@
+DROP TABLE "nip98_nonces" CASCADE;

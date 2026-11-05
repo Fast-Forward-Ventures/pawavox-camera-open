@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <title>Vault list</title>
+  <rect width="400" height="800" fill="#0A0A0A"/>
+  <rect x="40" y="40" width="320" height="720" fill="#000000" stroke="#2E2E2E" stroke-width="2" rx="40"/>
+  <rect x="50" y="50" width="300" height="700" fill="#0A0A0A" rx="32"/>
+  <rect x="155" y="65" width="90" height="22" fill="#000000" rx="11"/>
+  <text x="72" y="130" font-family="Geist, Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#FAFAFA">Vault</text>
+  <text x="72" y="154" font-family="Geist, Inter, system-ui, sans-serif" font-size="13" fill="#A8A8A8">14 recordings</text>
+  <rect x="72" y="178" width="256" height="40" fill="#1F1F1F" stroke="#2E2E2E" stroke-width="0.5" rx="8"/>
+  <g transform="translate(86, 198)" stroke="#666" stroke-width="1.5" fill="none">
+    <circle cx="0" cy="0" r="5"/>
+    <line x1="3.5" y1="3.5" x2="7" y2="7"/>
+  </g>
+  <text x="100" y="203" font-family="Geist, Inter, system-ui, sans-serif" font-size="13" fill="#666666">Search recordings</text>
+
+  <!-- row 1 -->
+  <rect x="72" y="234" width="256" height="76" fill="#1F1F1F" rx="2"/>
+  <rect x="72" y="234" width="60" height="76" fill="#2A2A2A" rx="2"/>
+  <g opacity="0.5" transform="translate(102, 272)" stroke="#666" stroke-width="1.5" fill="none">
+    <rect x="-12" y="-8" width="20" height="14" rx="2"/>
+    <path d="M 8 -4 L 14 -8 L 14 8 L 8 4 Z" fill="#666"/>
+  </g>
+  <text x="146" y="258" font-family="Geist, Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#FAFAFA">Polling station, ward 4</text>
+  <text x="146" y="278" font-family="Geist, Inter, system-ui, sans-serif" font-size="12" fill="#A8A8A8">Lagos, 14:32 today</text>
+  <circle cx="146" cy="296" r="3" fill="#7CFFB2"/>
+  <text x="156" y="300" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" fill="#7CFFB2">Saved</text>
+  <text x="320" y="300" font-family="JetBrains Mono, Courier New, monospace" font-size="11" fill="#666666" text-anchor="end">0:42</text>
+
+  <!-- row 2 -->
+  <rect x="72" y="320" width="256" height="76" fill="#1F1F1F" rx="2"/>
+  <rect x="72" y="320" width="60" height="76" fill="#2A2A2A" rx="2"/>
+  <g opacity="0.5" transform="translate(102, 358)" stroke="#666" stroke-width="1.5" fill="none">
+    <rect x="-3" y="-10" width="6" height="14" rx="3"/>
+    <path d="M -8 -2 a 8 8 0 0 0 16 0"/>
+    <line x1="0" y1="6" x2="0" y2="10"/>
+  </g>
+  <text x="146" y="344" font-family="Geist, Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#FAFAFA">Field interview</text>
+  <text x="146" y="364" font-family="Geist, Inter, system-ui, sans-serif" font-size="12" fill="#A8A8A8">Nairobi, yesterday</text>
+  <circle cx="146" cy="382" r="3" fill="#FFD166"/>
+  <text x="156" y="386" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" fill="#FFD166">Saving, 8 of 12</text>
+  <text x="320" y="386" font-family="JetBrains Mono, Courier New, monospace" font-size="11" fill="#666666" text-anchor="end">2:18</text>
+
+  <!-- row 3 -->
+  <rect x="72" y="406" width="256" height="76" fill="#1F1F1F" rx="2"/>
+  <rect x="72" y="406" width="60" height="76" fill="#2A2A2A" rx="2"/>
+  <g opacity="0.5" transform="translate(102, 444)" stroke="#666" stroke-width="1.5" fill="none">
+    <rect x="-3" y="-10" width="6" height="14" rx="3"/>
+    <path d="M -8 -2 a 8 8 0 0 0 16 0"/>
+  </g>
+  <text x="146" y="430" font-family="Geist, Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#FAFAFA">Voice note</text>
+  <text x="146" y="450" font-family="Geist, Inter, system-ui, sans-serif" font-size="12" fill="#A8A8A8">Nairobi, 2 days ago</text>
+  <circle cx="146" cy="468" r="3" fill="#7CFFB2"/>
+  <text x="156" y="472" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" fill="#7CFFB2">Saved</text>
+  <text x="320" y="472" font-family="JetBrains Mono, Courier New, monospace" font-size="11" fill="#666666" text-anchor="end">0:54</text>
+
+  <!-- row 4 -->
+  <rect x="72" y="492" width="256" height="76" fill="#1F1F1F" rx="2"/>
+  <rect x="72" y="492" width="60" height="76" fill="#2A2A2A" rx="2"/>
+  <g opacity="0.5" transform="translate(102, 530)" stroke="#666" stroke-width="1.5" fill="none">
+    <rect x="-12" y="-8" width="20" height="14" rx="2"/>
+    <path d="M 8 -4 L 14 -8 L 14 8 L 8 4 Z" fill="#666"/>
+  </g>
+  <text x="146" y="516" font-family="Geist, Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#FAFAFA">Roadblock checkpoint</text>
+  <text x="146" y="536" font-family="Geist, Inter, system-ui, sans-serif" font-size="12" fill="#A8A8A8">Lagos, 3 days ago</text>
+  <circle cx="146" cy="554" r="3" fill="#7CFFB2"/>
+  <text x="156" y="558" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" fill="#7CFFB2">Saved, shared with Amnesty</text>
+  <text x="320" y="558" font-family="JetBrains Mono, Courier New, monospace" font-size="11" fill="#666666" text-anchor="end">1:24</text>
+
+  <!-- bottom tab bar -->
+  <rect x="50" y="680" width="300" height="70" fill="#0A0A0A" stroke="#2E2E2E" stroke-width="0.5"/>
+  <text x="120" y="714" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" font-weight="500" fill="#FAFAFA" text-anchor="middle">Record</text>
+  <text x="200" y="714" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" font-weight="500" fill="#FAFAFA" text-anchor="middle">Vault</text>
+  <rect x="186" y="722" width="28" height="2" fill="#FAFAFA" rx="1"/>
+  <text x="280" y="714" font-family="Geist, Inter, system-ui, sans-serif" font-size="11" fill="#A8A8A8" text-anchor="middle">Settings</text>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "name": "pawavox-camera",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ],
+    "nohoist": [
+      "**/expo",
+      "**/expo/**",
+      "**/expo-*",
+      "**/expo-*/**",
+      "**/react-native",
+      "**/react-native/**",
+      "**/react-native-*",
+      "**/react-native-*/**",
+      "**/@expo/**",
+      "**/@react-native/**",
+      "**/@react-navigation/**",
+      "**/nativewind",
+      "**/nativewind/**",
+      "**/metro",
+      "**/metro/**",
+      "**/metro-*",
+      "**/metro-*/**"
+    ]
+  },
+  "scripts": {
+    "dev": "yarn workspace @pawavox/mobile start",
+    "ios": "yarn workspace @pawavox/mobile ios",
+    "android": "yarn workspace @pawavox/mobile android",
+    "web": "yarn workspace @pawavox/mobile web",
+    "icons": "node scripts/build-icons.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "yarn@1.22.22",
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}

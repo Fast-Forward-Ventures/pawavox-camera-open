@@ -1,0 +1,59 @@
+{
+  "name": "@pawavox/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pawavox Evidence backend. NIP-98 authenticated, per-device identity.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "prestart": "yarn build",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:deploy": "tsx src/db/migrate.ts",
+    "db:studio": "drizzle-kit studio",
+    "backfill:report-analysis": "tsx src/scripts/backfill-report-analysis.ts",
+    "backfill:ai-check": "tsx src/scripts/backfill-ai-check.ts",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f"
+  },
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.27.0",
+    "@google-cloud/storage": "^7.19.0",
+    "@google/genai": "^2.6.0",
+    "@noble/curves": "^1.6.0",
+    "@noble/hashes": "^1.5.0",
+    "@scure/base": "^1.1.9",
+    "@scure/bip39": "^1.4.0",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.9.0",
+    "@types/pg": "^8.11.10",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.36.4",
+    "express": "^4.21.1",
+    "express-async-errors": "^3.1.1",
+    "helmet": "^8.0.0",
+    "ioredis": "^5.4.1",
+    "nostr-tools": "^2.10.4",
+    "openai": "^6.37.0",
+    "pg": "^8.13.1",
+    "pino": "^9.5.0",
+    "pino-http": "^10.3.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "ulid": "^2.3.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.28.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <title>Pawavox Evidence horizontal lockup</title>
+  <rect width="900" height="240" fill="#0A0A0A"/>
+  <g transform="translate(80, 70)">
+    <path d="M 0 0
+             L 50 0
+             A 40 40 0 0 1 90 40
+             L 90 40
+             L 105 32
+             L 105 76
+             L 90 68
+             L 90 68
+             A 40 40 0 0 1 50 108
+             L 32 108
+             L 0 136
+             Z"
+          fill="#FAFAFA"/>
+    <g fill="#0A0A0A">
+      <rect x="24" y="44" width="6" height="22" rx="1.5"/>
+      <rect x="34" y="36" width="6" height="38" rx="1.5"/>
+      <rect x="44" y="28" width="6" height="54" rx="1.5"/>
+      <rect x="54" y="36" width="6" height="38" rx="1.5"/>
+      <rect x="64" y="44" width="6" height="22" rx="1.5"/>
+    </g>
+  </g>
+  <text x="240" y="108" font-family="Geist, Inter, system-ui, sans-serif" font-size="40" font-weight="600" letter-spacing="6" fill="#FAFAFA">PAWAVOX</text>
+  <text x="240" y="146" font-family="Geist, Inter, system-ui, sans-serif" font-size="16" font-weight="500" letter-spacing="6" fill="#A8A8A8">EVIDENCE</text>
+</svg>
